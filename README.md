@@ -1,5 +1,5 @@
 # Said Giovanny Salazar Marín
-### Arquitecto Empresarial de Información | Gobierno de Datos | Analítica & IA Corporativa
+### Data Governance & Data Architecture, Enterprise Architecture, Data Science, BI/BA, AI · Remote (UTC-5)
 
 **DAMA-CDMP®** · **TOGAF® Enterprise Architecture** · **Microsoft Azure Data Engineer** · **MCT**  
 📍 Bogotá, Colombia (Disponibilidad Remota LATAM / Global) · 🔗 [LinkedIn](https://www.linkedin.com/in/saidsalazar) · ✉️ giosalma@hotmail.com
@@ -8,10 +8,11 @@
 
 ## Propuesta de Valor Ejecutiva
 
-Con más de **25 años de experiencia** en el sector tecnológico, estructuro ecosistemas de **Gobierno de Datos, Arquitectura Empresarial y Analítica Avanzada** que transforman silos operativos en activos de información confiables, auditables y listos para Inteligencia Artificial.
+I help organizations trust their data and turn it into better decisions. 15+ years designing data governance, data quality and master data programs (DAMA-DMBOK, TOGAF) for public and private organizations, and preparing that data for analytics and AI.
 
-Mi enfoque combina el rigor metodológico de **TOGAF** y **DAMA-DMBOK** con una ejecución pragmática orientada a resultados de negocio: reducir el riesgo regulatorio, eliminar reprocesos operativos y acelerar el *time-to-market* de productos analíticos y modelos de IA.
+Results: +75% corporate data reliability across 8 data domains · +70% interoperability across 3 government entities · data and analytics teams of up to 25 professionals.
 
+Certifications: DAMA CDMP® · TOGAF® Practitioner · Microsoft Certified Trainer
 ---
 
 ## Portafolio de Arquitectura y Gobierno
