@@ -52,9 +52,18 @@ Results: +75% corporate data reliability across 8 data domains · +70% interoper
 
 ---
 
-## 🌐 Select Portfolio Language / Selecciona el idioma del portafolio
+---
 
-| English Version | Versión en Español |
-| :---: | :---: |
-| **Enterprise Data Governance & Architecture** | **Gobierno de Datos y Arquitectura Empresarial** |
-| [**Explore in English →**](https://github.com/giosalma/Propuesta-Gobierno-Datos/blob/main/en/README.md) | [**Explorar en Español →**](https://github.com/giosalma/Propuesta-Gobierno-Datos/blob/main/es/README.md) |
+## Select Portfolio Language / Selecciona el idioma del portafolio
+
+Explore the **Enterprise Data Governance & Architecture Portfolio** in your preferred language:
+
+<p align="left">
+  <a href="https://github.com/giosalma/Propuesta-Gobierno-Datos/blob/main/en/README.md">
+    <img src="./assets/btn-english.svg" alt="Read in English" height="56">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/giosalma/Propuesta-Gobierno-Datos/blob/main/es/README.md">
+    <img src="./assets/btn-espanol.svg" alt="Leer en Español" height="56">
+  </a>
+</p>

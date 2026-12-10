@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="56" viewBox="0 0 260 56" role="img" aria-label="Read in English">
+  <defs>
+    <linearGradient id="grad-en" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B365D"/>
+      <stop offset="100%" stop-color="#0F2342"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="258" height="54" rx="10" fill="url(#grad-en)" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.2"/>
+  <!-- Globe Icon -->
+  <g transform="translate(18, 16)" fill="none" stroke="#93C5FD" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="10"/>
+    <ellipse cx="12" cy="12" rx="4.2" ry="10"/>
+    <line x1="2" y1="12" x2="22" y2="12"/>
+  </g>
+  <!-- Labels -->
+  <text x="54" y="25" fill="#FFFFFF" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Read in English</text>
+  <text x="54" y="41" fill="#BFDBFE" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.6">PORTFOLIO · EN</text>
+  <!-- Arrow -->
+  <path d="M230 22 L237 28 L230 34" fill="none" stroke="#93C5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
