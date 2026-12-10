@@ -52,9 +52,10 @@ Results: +75% corporate data reliability across 8 data domains · +70% interoper
 
 ---
 
-## Select Portfolio Language / Selecciona el idioma del portafolio
+## 🌐 Select Portfolio Language / Selecciona el idioma del portafolio
 
-Explore the **Enterprise Data Governance & Architecture Portfolio** in your preferred language:
-
-[[https://img.shields.io/badge/Read%20in%20English-EN-0A66C2?style=for-the-badge]](https://github.com/giosalma/Propuesta-Gobierno-Datos/blob/main/en/README.md)
-[[https://img.shields.io/badge/Leer%20en%20Espa%C3%B1ol-ES-2E7D32?style=for-the-badge]](https://github.com/giosalma/Propuesta-Gobierno-Datos/blob/main/es/README.md)
+| 🇺🇸 English Version | 🇪🇸 Versión en Español |
+| :---: | :---: |
+| **Enterprise Data Governance & Architecture** | **Gobierno de Datos y Arquitectura Empresarial** |
+| 4-Layer Blueprint · Operating Model · MDM & Quality · Executable PoC | Blueprint 4 Capas · Modelo Operativo · MDM y Calidad · PoC Ejecutable |
+| [**Explore in English →**](https://github.com/giosalma/Propuesta-Gobierno-Datos/blob/main/en/README.md) | [**Explorar en Español →**](https://github.com/giosalma/Propuesta-Gobierno-Datos/blob/main/es/README.md) |
