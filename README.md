@@ -46,7 +46,7 @@ Results: +75% corporate data reliability across 8 data domains · +70% interoper
 
 ## Proven Impact in Enterprise Deployments
 
-* **+60%** improvement in data reliability through centralized Data Governance and MDM guidelines in holding-type environments.
+* **+75%** improvement in data reliability across **8 data domains** through centralized Data Governance, MDM, and data quality controls.
 * **40% → 65%** improvement in requirements fulfillment by aligning data governance controls with enterprise delivery workflows.
 * **>95% SLA compliance** leading multidisciplinary teams of **25+ professionals** across a **EUR 1.5M+ portfolio**.
 * Significant reduction in interoperability incidents by standardizing dictionaries, integration architectures, and cross-cutting quality controls.
