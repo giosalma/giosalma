@@ -47,10 +47,9 @@ Results: +75% corporate data reliability across 8 data domains · +70% interoper
 ## Proven Impact in Enterprise Deployments
 
 * **+60%** improvement in data reliability through centralized Data Governance and MDM guidelines in holding-type environments.
-* **+80%** acceleration in analytics delivery by supplying clean, standardized, and governed data to BI and Data Science teams.
+* **40% → 65%** improvement in requirements fulfillment by aligning data governance controls with enterprise delivery workflows.
+* **>95% SLA compliance** leading multidisciplinary teams of **25+ professionals** across a **EUR 1.5M+ portfolio**.
 * Significant reduction in interoperability incidents by standardizing dictionaries, integration architectures, and cross-cutting quality controls.
-
----
 
 ---
 
@@ -59,11 +58,11 @@ Results: +75% corporate data reliability across 8 data domains · +70% interoper
 Explore the **Enterprise Data Governance & Architecture Portfolio** in your preferred language:
 
 <p align="left">
-  <a href="https://github.com/giosalma/Propuesta-Gobierno-Datos/blob/main/en/README.md">
+  <a href="https://github.com/giosalma/Enterprise-Data-Governance-Blueprint/blob/main/en/README.md">
     <img src="./assets/btn-english.svg" alt="Read in English" height="56">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/giosalma/Propuesta-Gobierno-Datos/blob/main/es/README.md">
+  <a href="https://github.com/giosalma/Enterprise-Data-Governance-Blueprint/blob/main/es/README.md">
     <img src="./assets/btn-espanol.svg" alt="Leer en Español" height="56">
   </a>
 </p>
