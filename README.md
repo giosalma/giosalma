@@ -55,14 +55,14 @@ Results: +75% corporate data reliability across 8 data domains · +70% interoper
 
 ## Select Portfolio Language / Selecciona el idioma del portafolio
 
-Explore the **Enterprise Data Governance & Architecture Portfolio** in your preferred language:
+Explore my **projects and practical samples** organized by service line in your preferred language:
 
 <p align="left">
-  <a href="https://github.com/giosalma/Enterprise-Data-Governance-Blueprint/blob/main/en/README.md">
+  <a href="./en/README.md">
     <img src="./assets/btn-english.svg" alt="Read in English" height="56">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/giosalma/Enterprise-Data-Governance-Blueprint/blob/main/es/README.md">
+  <a href="./es/README.md">
     <img src="./assets/btn-espanol.svg" alt="Leer en Español" height="56">
   </a>
 </p>
