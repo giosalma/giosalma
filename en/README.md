@@ -13,7 +13,6 @@ Strategic and enterprise architecture blueprints, operating models, and technica
 | Project | Focus & Key Artifacts | Language | Link |
 | :--- | :--- | :--- | :--- |
 | **Enterprise Data Governance & Architecture (`Enterprise-Data-Governance-Blueprint`)** | 4-layer Reference Architecture (Data Fabric + MDM + Quality + Analytics/AI), Operating Model, RACI Matrix, Zero Trust policies, and executable Python/BigQuery PoC. | EN & ES | [Open in English →](https://github.com/giosalma/Enterprise-Data-Governance-Blueprint/blob/main/en/README.md) |
-| **Enterprise GenAI Gateway (`Enterprise-GenAI-Gateway`)** | Python-based enterprise architecture to govern and integrate corporate data with Large Language Models (LLMs) under security, compliance, and scalability controls. | Technical | [View Repository →](https://github.com/giosalma/Enterprise-GenAI-Gateway) |
 
 ---
 

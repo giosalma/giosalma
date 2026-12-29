@@ -13,7 +13,6 @@ Blueprints estratégicos de arquitectura empresarial, modelos operativos e imple
 | Proyecto | Enfoque y Artefactos Clave | Idioma | Enlace |
 | :--- | :--- | :--- | :--- |
 | **Gobierno de Datos y Arquitectura Empresarial (`Enterprise-Data-Governance-Blueprint`)** | Arquitectura de Referencia en 4 capas (Data Fabric + MDM + Calidad + Analítica/IA), Modelo Operativo, Matriz RACI, políticas Zero Trust y PoC ejecutable en Python/BigQuery. | ES y EN | [Abrir en Español →](https://github.com/giosalma/Enterprise-Data-Governance-Blueprint/blob/main/es/README.md) |
-| **Enterprise GenAI Gateway (`Enterprise-GenAI-Gateway`)** | Arquitectura base en Python para gobernar e integrar datos corporativos con modelos de lenguaje (LLMs) bajo controles de seguridad, cumplimiento y escalabilidad. | Técnico | [Ver Repositorio →](https://github.com/giosalma/Enterprise-GenAI-Gateway) |
 
 ---
 
