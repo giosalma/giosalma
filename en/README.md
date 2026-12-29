@@ -23,7 +23,7 @@ Practical samples demonstrating source verification, data normalization, error d
 
 | Project | Scope & Highlights | Deliverable Language | Link |
 | :--- | :--- | :--- | :--- |
-| **60 Corporate AI Tools, Researched & Cleaned (`muestra-investigacion-datos-ia`)** | Practice project: 60 real tools across 9 categories in 16 structured columns, dynamic KPI dashboard, SOC 2 audit, and 24-row simulated before/after cleaning log with live Excel formulas. | README in EN & ES *(Excel & screenshots in Spanish)* | [Read Case Study (EN) →](https://github.com/giosalma/muestra-investigacion-datos-ia/blob/main/README.en.md) |
+| **60 Corporate AI Tools, Researched & Cleaned (`corporate-ai-tools-research-sample`)** | Practice project: 60 real tools across 9 categories in 16 structured columns, dynamic KPI dashboard, SOC 2 audit, and 24-row simulated before/after cleaning log with live Excel formulas. | README in EN & ES *(Excel & screenshots in Spanish)* | [Read Case Study (EN) →](https://github.com/giosalma/corporate-ai-tools-research-sample) |
 
 ---
 

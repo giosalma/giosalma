@@ -23,7 +23,7 @@ Muestras prácticas que demuestran investigación en fuentes primarias, normaliz
 
 | Proyecto | Alcance y Destacados | Idioma del Entregable | Enlace |
 | :--- | :--- | :--- | :--- |
-| **60 Herramientas de IA Corporativa (`muestra-investigacion-datos-ia`)** | Proyecto de práctica: 60 herramientas reales en 9 categorías y 16 columnas, tablero ejecutivo dinámico, auditoría SOC 2 y bitácora simulada de limpieza (24 casos) con fórmulas en vivo. | README en ES y EN *(Excel y capturas en español)* | [Ver Caso de Estudio (ES) →](https://github.com/giosalma/muestra-investigacion-datos-ia/blob/main/README.md) |
+| **60 Herramientas de IA Corporativa (`corporate-ai-tools-research-sample`)** | Proyecto de práctica: 60 herramientas reales en 9 categorías y 16 columnas, tablero ejecutivo dinámico, auditoría SOC 2 y bitácora simulada de limpieza (24 casos) con fórmulas en vivo. | README en ES y EN *(Excel y capturas en español)* | [Ver Caso de Estudio (ES) →](https://github.com/giosalma/corporate-ai-tools-research-sample/blob/main/README.es.md) |
 
 ---
 
